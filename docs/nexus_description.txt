@@ -1,0 +1,387 @@
+[size=5][b]H3VR2: Hands of a Pro[/b][/size]
+Tactical hand animations for [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (the Quest build, played on PC through [b]Venture[/b]). Your virtual hands hold every gun like a professional: fingers close on each gun's own model, the thumb rides forward or sits on the safety, the support hand wraps the trigger hand, reloads and actions get their own moves.
+
+[color=#9a948e]The mod was made with AI (Claude) under the author's direction and tested by the author. It is not affiliated with the game's developers. No game files are stored or distributed here.[/color]
+
+[b]Current version: 0.5.1[/b]. Two files: [b]Mod Manager with Hands of a Pro[/b] (one installer, easiest) or [b]Hands of a Pro - mod only (.qmod)[/b] for players who already have the [b]H3VR2 Mod Manager[/b]. Also on [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/releases]GitHub Releases[/url].
+
+[size=4][b]Pro grips for every gun[/b][/size]
+[list]
+[*]New finger poses for every firearm in the game, closed onto that gun's own model (no fingers floating or sinking)
+[*]Trigger discipline: the index lies along the frame when it is off the trigger; touch the trigger and it is there at once
+[*]Thumb forward along the frame (1911: on the safety; rifles: by the selector)
+[*]Two-handed pistol: the support hand wraps the trigger hand, thumbs forward; revolvers: thumbs crossed low
+[*]C-clamp on railed handguards (M4, SCAR...): thumb over the top, palm on the side
+[*]Free grip: handguards, pumps, slides and charging handles can be taken from any side
+[*]Recoil squeeze scaled by calibre
+[/list]
+
+[size=4][b]Reloads and actions[/b][/size]
+[list]
+[*]Slide, pump, bolt and charging handle get a hard grip while they move; the Mosin bolt gets a full-palm yank
+[*]Accents on the game's own actions: magazine release, slide catch, hammer, press-check
+[*]Empty magazine / locked slide: a short twitch, then the thumb drifts to the magazine release
+[*]Magazines, rounds, speedloaders and clips held like a pro
+[/list]
+
+[size=4][b]Knives and tricks[/b][/size]
+[list]
+[*]Knives: thumb on the spine, reverse grip; the karambit spins on your finger like a revolver (hold A+B / X+Y and roll the wrist)
+[*]Point-and-throw: point with the empty hand, throw the knife with the other, and it flies where you pointed (it only helps a throw that already goes that way, at most 25°, with your own throwing speed)
+[*]Coin roll over the knuckles, keycards between two fingers, tools in a work grip
+[/list]
+
+[size=4][b]Living hands[/b][/size]
+[list]
+[*]Hands pre-shape before a grab, release sharply on a throw and smoothly when you set something down
+[*]A calm "ready" hand at rest, rare subtle fidgets, special-forces hand signals from your real finger positions on the controller
+[*]Reactions in the fingers only: a flinch when you are hit, a tremor at low health; animations slow down in slow-mo
+[*]Weak haptic ticks on accents (can be turned off)
+[/list]
+
+[size=4][b]Settings[/b][/size]
+Everything can be switched off and tuned with sliders on the mod's page in the [b]H3VR2 Mod Manager[/b], or in [i]prohands.cfg[/i] (the game re-reads it every second, changes apply while you play).
+
+[size=4][b]Requirements[/b][/size]
+[list]
+[*]Your own purchased copy of H3VR2, game version [b]20261210B[/b], in [b]Venture 0.3.0 (Alpha)[/b] on a Windows PC
+[*][b]PC / Venture only[/b] - it does not run on a standalone Quest
+[*]For the mod-only file: the [b]H3VR2 Mod Manager[/b] (its own page here on Nexus and [url=https://github.com/ImmortalSouull/h3vr2-mod-manager]on GitHub[/url])
+[*]Works together with our other H3VR2 mods (Cursed, H3MP2)
+[/list]
+
+[size=4][b]Installation[/b][/size]
+[list=1]
+[*][b]Mod Manager with Hands of a Pro:[/b] unpack the zip, run [i]H3VR2-Mod-Manager-prohands-Setup.exe[/i], press [b]Install[/b] - it puts the mod loader and Hands of a Pro into your game (your original game file is kept). Start H3VR2 in Venture.
+[*][b]Mod only:[/b] install the H3VR2 Mod Manager, then open [i]prohands.qmod[/i] with it (double-click or [b]Add mod[/b]).
+[/list]
+Check: the Venture log ([i]%LOCALAPPDATA%\Venture\logs\runtime-com.rustltd.h3vr2.log[/i]) shows lines with [i][ProHands][/i].
+The Mod Manager sends error reports (with its logs) to help fix bugs; you can turn this off on its Help page.
+
+[size=4][b]Known limits[/b][/size]
+[list]
+[*]Tied to game version 20261210B: after a game update a new build is needed (the Mod Manager tells you)
+[*]Knife and coin tricks have had less testing than guns
+[*]The game's own action poses (magazine release, slide catch...) stay the game's; the mod adds to them
+[/list]
+
+[size=4][b]Bugs[/b][/size]
+Use the Bugs tab or the comments, or Discord [b]immortal_souul[/b]. Please attach the Venture log and say which gun and grip.
+
+[size=4][b]How this mod was made (how AI was used)[/b][/size]
+The mod's code was written by the AI assistant [b]Claude[/b] (Anthropic) under my direction. I defined the style ("John Wick level" grips, a new pose for every weapon, C-clamp, no automatic actions), made all design decisions and did the testing in the headset with recordings after every session. The AI wrote the C++ mod and the offline tools that read the game's own models and hand poses to fit the fingers to every gun, and fixed what I found in testing. No AI-generated art, models, textures or audio are included; screenshots are from my own gameplay and PC renders of the game's models.
+
+[size=4][b]License[/b][/size]
+© 2026 ImmortalSouull. All rights reserved - this mod is [b]not open source[/b]. It is published only here on Nexus Mods and on [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro]GitHub[/url]. You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission - Discord: [b]immortal_souul[/b]. Full terms: [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/blob/main/LICENSE]LICENSE[/url]; third-party parts: [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+
+[spoiler=Русский]
+[size=5][b]H3VR2: Hands of a Pro[/b][/size]
+Тактические анимации рук для [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (Quest-версия, в которую играют на ПК через [b]Venture[/b]). Виртуальные руки держат любое оружие как профи: пальцы смыкаются точно по модели конкретного ствола, большой палец лежит вдоль рамки или на предохранителе, вторая рука обхватывает ведущую, а перезарядка и манипуляции получают свои движения.
+
+[color=#9a948e]Мод сделан с помощью ИИ (Claude) под руководством автора и протестирован автором. Он не связан с разработчиками игры. Здесь не хранятся и не распространяются файлы игры.[/color]
+
+[b]Текущая версия: 0.5.1[/b]. Два файла: [b]Mod Manager with Hands of a Pro[/b] (один установщик, проще всего) или [b]Hands of a Pro - mod only (.qmod)[/b] для тех, у кого уже есть [b]H3VR2 Mod Manager[/b]. Также на [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/releases]GitHub Releases[/url].
+
+[size=4][b]Профессиональный хват для любого оружия[/b][/size]
+[list]
+[*]Новые позы пальцев для каждого огнестрела в игре, сомкнутые по модели именно этого ствола (пальцы не висят в воздухе и не проваливаются внутрь)
+[*]Дисциплина спуска: когда палец не на спуске, указательный лежит вдоль рамки; коснулся спуска — и он сразу там
+[*]Большой палец вытянут вдоль рамки (1911 — на предохранителе, винтовки — у переводчика огня)
+[*]Пистолет двумя руками: вторая рука обхватывает ведущую, большие пальцы вперёд; револьверы — большие пальцы скрещены внизу
+[*]C-clamp на цевьях с планками (M4, SCAR...): большой палец сверху, ладонь сбоку
+[*]Свободный хват: цевьё, помпу, затвор и рукоятку взведения можно взять с любой стороны
+[*]Сжатие руки при отдаче зависит от калибра
+[/list]
+
+[size=4][b]Перезарядка и манипуляции[/b][/size]
+[list]
+[*]Затвор, помпа и рукоятка взведения в движении берутся крепким хватом; затвор Мосина дёргается всей ладонью
+[*]Акценты на родных действиях игры: сброс магазина, затворная задержка, курок, проверка патронника
+[*]Пустой магазин / затвор на задержке: короткий рывок, потом большой палец тянется к кнопке сброса магазина
+[*]Магазины, патроны, спидлоадеры и обоймы — хват как у профи
+[/list]
+
+[size=4][b]Ножи и трюки[/b][/size]
+[list]
+[*]Ножи: большой палец на обухе, обратный хват; керамбит крутится на пальце, как револьвер (зажми A+B / X+Y и крути кистью)
+[*]Point-and-throw: укажи пустой рукой, брось нож другой — и он полетит туда, куда ты указал (помогает только броску, который и так летит в ту сторону, максимум на 25°, с твоей собственной скоростью броска)
+[*]Монетка катится по костяшкам, ключ-карты между двумя пальцами, инструменты в рабочем хвате
+[/list]
+
+[size=4][b]Живые руки[/b][/size]
+[list]
+[*]Руки заранее принимают форму перед захватом, резко отпускают при броске и плавно, когда что-то кладёшь
+[*]Спокойная «готовая» рука в покое, редкие едва заметные движения, жесты спецназа по реальному положению твоих пальцев на контроллере
+[*]Реакции только в пальцах: вздрагивание при попадании, дрожь при низком здоровье; в слоу-мо анимации замедляются
+[*]Лёгкие тактильные щелчки (вибрация) на акцентах (можно отключить)
+[/list]
+
+[size=4][b]Настройки[/b][/size]
+Всё можно отключить и подстроить ползунками на странице мода в [b]H3VR2 Mod Manager[/b] или в [i]prohands.cfg[/i] (игра перечитывает его каждую секунду, изменения применяются прямо во время игры).
+
+[size=4][b]Требования[/b][/size]
+[list]
+[*]Своя купленная копия H3VR2, версия игры [b]20261210B[/b], в [b]Venture 0.3.0 (Alpha)[/b] на ПК с Windows
+[*][b]Только ПК / Venture[/b] - на автономном Quest не работает
+[*]Для файла «только мод»: [b]H3VR2 Mod Manager[/b] (у него своя страница здесь на Nexus и [url=https://github.com/ImmortalSouull/h3vr2-mod-manager]на GitHub[/url])
+[*]Работает вместе с другими нашими модами для H3VR2 (Cursed, H3MP2)
+[/list]
+
+[size=4][b]Установка[/b][/size]
+[list=1]
+[*][b]Mod Manager с Hands of a Pro:[/b] распакуй zip, запусти [i]H3VR2-Mod-Manager-prohands-Setup.exe[/i], нажми [b]Install[/b] (Установить) - он поставит в игру загрузчик модов и Hands of a Pro (оригинальный файл игры сохраняется). Запусти H3VR2 в Venture.
+[*][b]Только мод:[/b] установи H3VR2 Mod Manager, затем открой в нём [i]prohands.qmod[/i] (двойной клик или [b]Add mod[/b]).
+[/list]
+Проверка: в логе Venture ([i]%LOCALAPPDATA%\Venture\logs\runtime-com.rustltd.h3vr2.log[/i]) есть строки с [i][ProHands][/i].
+Mod Manager отправляет отчёты об ошибках (со своими логами), чтобы помочь исправлять баги; это можно отключить на его странице Help.
+
+[size=4][b]Известные ограничения[/b][/size]
+[list]
+[*]Привязан к версии игры 20261210B: после обновления игры нужна новая сборка (Mod Manager об этом сообщит)
+[*]Трюки с ножами и монетой тестировались меньше, чем оружие
+[*]Родные позы игры для действий (сброс магазина, затворная задержка...) остаются игровыми; мод только дополняет их
+[/list]
+
+[size=4][b]Баги[/b][/size]
+Пиши во вкладку Bugs или в комментарии, либо в Discord [b]immortal_souul[/b]. Приложи лог Venture и напиши, какое оружие и какой хват.
+
+[size=4][b]Как сделан этот мод (как использовался ИИ)[/b][/size]
+Код мода написал ИИ-ассистент [b]Claude[/b] (Anthropic) под моим руководством. Я задал стиль (хват «уровня Джона Уика», новая поза для каждого оружия, C-clamp, никаких автоматических действий), принимал все решения по дизайну и тестировал в шлеме, записывая видео после каждой сессии. ИИ написал мод на C++ и офлайн-инструменты, которые читают родные модели игры и позы рук, чтобы подогнать пальцы под каждое оружие, и исправлял то, что я находил при тестах. Никакой сгенерированной ИИ графики, моделей, текстур или звука в моде нет; скриншоты — из моей собственной игры и ПК-рендеры моделей игры.
+
+[size=4][b]Лицензия[/b][/size]
+© 2026 ImmortalSouull. Все права защищены - этот мод [b]не является open source[/b]. Он публикуется только здесь, на Nexus Mods, и на [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro]GitHub[/url]. Можно играть, показывать мод в видео и стримах (указав название мода, автора ImmortalSouull и страницу, откуда ты его скачал, со ссылкой) и добавлять его в Nexus Collections. Перезаливы, изменённые версии, переводы и использование кода — только с моего разрешения, Discord: [b]immortal_souul[/b]. Полные условия: [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/blob/main/LICENSE]LICENSE[/url]; сторонние компоненты: [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Polski]
+[size=5][b]H3VR2: Hands of a Pro[/b][/size]
+Taktyczne animacje dłoni do [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (wersja na Quest, w którą gra się na PC przez [b]Venture[/b]). Wirtualne dłonie trzymają każdą broń jak zawodowiec: palce zaciskają się na modelu konkretnej broni, kciuk leży wzdłuż szkieletu albo na bezpieczniku, ręka wspierająca obejmuje rękę strzelającą, a przeładowania i obsługa broni mają własne ruchy.
+
+[color=#9a948e]Mod powstał z pomocą AI (Claude) pod kierunkiem autora i został przez autora przetestowany. Nie jest powiązany z twórcami gry. Nie przechowujemy tu ani nie rozpowszechniamy żadnych plików gry.[/color]
+
+[b]Aktualna wersja: 0.5.1[/b]. Dwa pliki: [b]Mod Manager with Hands of a Pro[/b] (jeden instalator, najprościej) albo [b]Hands of a Pro - mod only (.qmod)[/b] dla graczy, którzy mają już [b]H3VR2 Mod Manager[/b]. Także na [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/releases]GitHub Releases[/url].
+
+[size=4][b]Profesjonalny chwyt każdej broni[/b][/size]
+[list]
+[*]Nowe ułożenia palców dla każdej broni palnej w grze, zaciśnięte na modelu właśnie tej broni (palce nie wiszą w powietrzu i nie wchodzą w broń)
+[*]Dyscyplina spustu: gdy palec nie jest na spuście, wskazujący leży wzdłuż szkieletu; dotknij spustu i od razu tam jest
+[*]Kciuk wyciągnięty wzdłuż szkieletu (1911: na bezpieczniku; karabiny: przy przełączniku rodzaju ognia)
+[*]Pistolet oburącz: ręka wspierająca obejmuje rękę strzelającą, kciuki do przodu; rewolwery: kciuki skrzyżowane nisko
+[*]C-clamp na łożach z szynami (M4, SCAR...): kciuk na górze, dłoń z boku
+[*]Wolny chwyt: łoże, pompkę, zamek i rączkę przeładowania można złapać z każdej strony
+[*]Zaciśnięcie dłoni przy odrzucie zależy od kalibru
+[/list]
+
+[size=4][b]Przeładowania i obsługa broni[/b][/size]
+[list]
+[*]Zamek, pompka i rączka przeładowania są trzymane mocnym chwytem, gdy się poruszają; zamek Mosina szarpany całą dłonią
+[*]Akcenty na własnych akcjach gry: zwalnianie magazynka, zatrzask zamka, kurek, sprawdzenie komory (press-check)
+[*]Pusty magazynek / zamek na zatrzasku: krótkie drgnięcie, potem kciuk wędruje do zwalniacza magazynka
+[*]Magazynki, naboje, speedloadery i łódki trzymane jak u zawodowca
+[/list]
+
+[size=4][b]Noże i triki[/b][/size]
+[list]
+[*]Noże: kciuk na grzbiecie, chwyt odwrotny; karambit kręci się na palcu jak rewolwer (przytrzymaj A+B / X+Y i obracaj nadgarstkiem)
+[*]Wskaż i rzuć: wskaż pustą ręką, rzuć nożem drugą, a poleci tam, gdzie wskazałeś (pomaga tylko rzutowi, który i tak leci w tę stronę, maksymalnie o 25°, z twoją własną prędkością rzutu)
+[*]Moneta tocząca się po kostkach, karty-klucze między dwoma palcami, narzędzia w roboczym chwycie
+[/list]
+
+[size=4][b]Żywe dłonie[/b][/size]
+[list]
+[*]Dłonie układają się przed chwytem, puszczają ostro przy rzucie i płynnie, gdy coś odkładasz
+[*]Spokojna dłoń „w gotowości” w spoczynku, rzadkie subtelne ruchy palców, gesty sił specjalnych z prawdziwego ułożenia twoich palców na kontrolerze
+[*]Reakcje tylko w palcach: wzdrygnięcie po trafieniu, drżenie przy niskim zdrowiu; w slow-mo animacje zwalniają
+[*]Słabe stuknięcia wibracji przy akcentach (można wyłączyć)
+[/list]
+
+[size=4][b]Ustawienia[/b][/size]
+Wszystko można wyłączyć i dostroić suwakami na stronie moda w [b]H3VR2 Mod Manager[/b] albo w [i]prohands.cfg[/i] (gra wczytuje go ponownie co sekundę, zmiany działają w trakcie gry).
+
+[size=4][b]Wymagania[/b][/size]
+[list]
+[*]Własna, kupiona kopia H3VR2, wersja gry [b]20261210B[/b], w [b]Venture 0.3.0 (Alpha)[/b] na PC z Windows
+[*][b]Tylko PC / Venture[/b] - nie działa na samodzielnym Quest
+[*]Dla pliku „sam mod”: [b]H3VR2 Mod Manager[/b] (ma własną stronę tutaj na Nexus i [url=https://github.com/ImmortalSouull/h3vr2-mod-manager]na GitHubie[/url])
+[*]Działa razem z naszymi innymi modami do H3VR2 (Cursed, H3MP2)
+[/list]
+
+[size=4][b]Instalacja[/b][/size]
+[list=1]
+[*][b]Mod Manager z Hands of a Pro:[/b] rozpakuj zip, uruchom [i]H3VR2-Mod-Manager-prohands-Setup.exe[/i], naciśnij [b]Install[/b] (Zainstaluj) - wgra do gry loader modów i Hands of a Pro (oryginalny plik gry zostaje zachowany). Uruchom H3VR2 w Venture.
+[*][b]Sam mod:[/b] zainstaluj H3VR2 Mod Manager, a potem otwórz w nim [i]prohands.qmod[/i] (dwuklik albo [b]Add mod[/b]).
+[/list]
+Sprawdzenie: w logu Venture ([i]%LOCALAPPDATA%\Venture\logs\runtime-com.rustltd.h3vr2.log[/i]) są linie z [i][ProHands][/i].
+Mod Manager wysyła raporty błędów (ze swoimi logami), żeby pomóc w naprawianiu bugów; można to wyłączyć na jego stronie Help.
+
+[size=4][b]Znane ograniczenia[/b][/size]
+[list]
+[*]Powiązany z wersją gry 20261210B: po aktualizacji gry potrzebny jest nowy build (Mod Manager o tym poinformuje)
+[*]Triki z nożami i monetą były testowane mniej niż broń
+[*]Własne pozy gry dla akcji (zwalnianie magazynka, zatrzask zamka...) pozostają z gry; mod je tylko uzupełnia
+[/list]
+
+[size=4][b]Błędy[/b][/size]
+Użyj zakładki Bugs lub komentarzy albo napisz na Discordzie [b]immortal_souul[/b]. Dołącz log Venture i napisz, jaka broń i jaki chwyt.
+
+[size=4][b]Jak powstał ten mod (jak użyto AI)[/b][/size]
+Kod moda napisał asystent AI [b]Claude[/b] (Anthropic) pod moim kierunkiem. Ja ustaliłem styl (chwyty „na poziomie Johna Wicka”, nowa poza dla każdej broni, C-clamp, żadnych automatycznych akcji), podjąłem wszystkie decyzje projektowe i testowałem w goglach, z nagraniami po każdej sesji. AI napisało mod w C++ oraz narzędzia offline, które odczytują własne modele gry i pozy dłoni, żeby dopasować palce do każdej broni, i poprawiało to, co znalazłem w testach. Mod nie zawiera grafiki, modeli, tekstur ani dźwięku wygenerowanych przez AI; zrzuty ekranu pochodzą z mojej własnej rozgrywki, a rendery z PC przedstawiają modele z gry.
+
+[size=4][b]Licencja[/b][/size]
+© 2026 ImmortalSouull. Wszelkie prawa zastrzeżone - ten mod [b]nie jest open source[/b]. Jest publikowany tylko tutaj na Nexus Mods i na [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro]GitHubie[/url]. Możesz w niego grać, pokazywać go w filmach i na streamach (podając nazwę moda, jego autora ImmortalSouull i stronę, z której go pobrałeś, z linkiem) oraz dodawać go do Nexus Collections. Ponowne wrzucanie, zmienione wersje, tłumaczenia i wykorzystywanie kodu wymagają mojej zgody - Discord: [b]immortal_souul[/b]. Pełne warunki: [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/blob/main/LICENSE]LICENSE[/url]; elementy zewnętrzne: [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Deutsch]
+[size=5][b]H3VR2: Hands of a Pro[/b][/size]
+Taktische Handanimationen für [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (die Quest-Version, auf dem PC über [b]Venture[/b] gespielt). Deine virtuellen Hände halten jede Waffe wie ein Profi: Die Finger schließen sich um das Modell genau dieser Waffe, der Daumen liegt vorne am Rahmen oder auf der Sicherung, die Stützhand umschließt die Schusshand, und Nachladen und Bedienung bekommen eigene Bewegungen.
+
+[color=#9a948e]Die Mod wurde mit KI (Claude) unter Anleitung des Autors erstellt und vom Autor getestet. Sie steht in keiner Verbindung zu den Entwicklern des Spiels. Hier werden keine Spieldateien gespeichert oder verbreitet.[/color]
+
+[b]Aktuelle Version: 0.5.1[/b]. Zwei Dateien: [b]Mod Manager with Hands of a Pro[/b] (ein Installer, am einfachsten) oder [b]Hands of a Pro - mod only (.qmod)[/b] für Spieler, die den [b]H3VR2 Mod Manager[/b] schon haben. Auch auf [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/releases]GitHub Releases[/url].
+
+[size=4][b]Profi-Griffe für jede Waffe[/b][/size]
+[list]
+[*]Neue Fingerposen für jede Schusswaffe im Spiel, angelegt an das Modell genau dieser Waffe (keine schwebenden oder versinkenden Finger)
+[*]Abzugsdisziplin: Ist der Finger nicht am Abzug, liegt der Zeigefinger am Rahmen; berühre den Abzug, und er ist sofort dort
+[*]Daumen nach vorne am Rahmen (1911: auf der Sicherung; Gewehre: am Feuerwahlhebel)
+[*]Pistole beidhändig: Die Stützhand umschließt die Schusshand, Daumen nach vorne; Revolver: Daumen tief gekreuzt
+[*]C-clamp am Handschutz mit Schienen (M4, SCAR...): Daumen oben drüber, Handfläche an der Seite
+[*]Freier Griff: Handschutz, Pumpe, Schlitten und Spannhebel lassen sich von jeder Seite greifen
+[*]Beim Rückstoß packt die Hand fester zu, je nach Kaliber
+[/list]
+
+[size=4][b]Nachladen und Bedienung[/b][/size]
+[list]
+[*]Schlitten, Pumpe, Verschluss und Spannhebel werden in der Bewegung fest gepackt; der Mosin-Verschluss wird mit der ganzen Hand gerissen
+[*]Akzente auf die eigenen Aktionen des Spiels: Magazinauswurf, Schlittenfang, Hahn, Press-Check
+[*]Leeres Magazin / Schlitten hinten gefangen: ein kurzes Zucken, dann wandert der Daumen zum Magazinauswurf
+[*]Magazine, Patronen, Speedloader und Ladestreifen werden wie von Profis gehalten
+[/list]
+
+[size=4][b]Messer und Tricks[/b][/size]
+[list]
+[*]Messer: Daumen auf dem Messerrücken, Rückhandgriff; das Karambit dreht sich am Finger wie ein Revolver (A+B / X+Y halten und das Handgelenk drehen)
+[*]Zeigen und Werfen: Mit der freien Hand zeigen, mit der anderen das Messer werfen, und es fliegt dorthin, wo du hingezeigt hast (das hilft nur einem Wurf, der schon in diese Richtung geht, höchstens 25°, mit deiner eigenen Wurfgeschwindigkeit)
+[*]Münze über die Fingerknöchel rollen, Keycards zwischen zwei Fingern, Werkzeuge im Arbeitsgriff
+[/list]
+
+[size=4][b]Lebendige Hände[/b][/size]
+[list]
+[*]Die Hände formen sich schon vor dem Greifen, lassen beim Werfen scharf los und sanft, wenn du etwas ablegst
+[*]Eine ruhige „bereite“ Hand im Leerlauf, seltene dezente Fingerbewegungen, Handzeichen wie bei Spezialeinheiten aus deinen echten Fingerpositionen am Controller
+[*]Reaktionen nur in den Fingern: ein Zucken bei Treffern, ein Zittern bei wenig Gesundheit; in Zeitlupe werden die Animationen langsamer
+[*]Leichte haptische Ticks bei Akzenten (abschaltbar)
+[/list]
+
+[size=4][b]Einstellungen[/b][/size]
+Alles lässt sich auf der Seite der Mod im [b]H3VR2 Mod Manager[/b] mit Schiebereglern abschalten und anpassen, oder in [i]prohands.cfg[/i] (das Spiel liest die Datei jede Sekunde neu, Änderungen wirken direkt während des Spielens).
+
+[size=4][b]Voraussetzungen[/b][/size]
+[list]
+[*]Eine eigene, gekaufte Kopie von H3VR2, Spielversion [b]20261210B[/b], in [b]Venture 0.3.0 (Alpha)[/b] auf einem Windows-PC
+[*][b]Nur PC / Venture[/b] - läuft nicht auf einer eigenständigen Quest
+[*]Für die Datei „nur Mod“: der [b]H3VR2 Mod Manager[/b] (eigene Seite hier auf Nexus und [url=https://github.com/ImmortalSouull/h3vr2-mod-manager]auf GitHub[/url])
+[*]Funktioniert zusammen mit unseren anderen H3VR2-Mods (Cursed, H3MP2)
+[/list]
+
+[size=4][b]Installation[/b][/size]
+[list=1]
+[*][b]Mod Manager mit Hands of a Pro:[/b] Entpacke das ZIP, starte [i]H3VR2-Mod-Manager-prohands-Setup.exe[/i] und drücke [b]Install[/b] (Installieren) - es spielt den Mod-Loader und Hands of a Pro in dein Spiel ein (deine originale Spieldatei bleibt erhalten). Starte H3VR2 in Venture.
+[*][b]Nur die Mod:[/b] Installiere den H3VR2 Mod Manager und öffne damit [i]prohands.qmod[/i] (Doppelklick oder [b]Add mod[/b]).
+[/list]
+Prüfen: Im Venture-Log ([i]%LOCALAPPDATA%\Venture\logs\runtime-com.rustltd.h3vr2.log[/i]) stehen Zeilen mit [i][ProHands][/i].
+Der Mod Manager sendet Fehlerberichte (mit seinen Logs), damit Bugs behoben werden können; das lässt sich auf seiner Help-Seite abschalten.
+
+[size=4][b]Bekannte Einschränkungen[/b][/size]
+[list]
+[*]An die Spielversion 20261210B gebunden: Nach einem Spielupdate wird ein neuer Build gebraucht (der Mod Manager sagt es dir)
+[*]Messer- und Münztricks wurden weniger getestet als Waffen
+[*]Die eigenen Aktionsposen des Spiels (Magazinauswurf, Schlittenfang...) bleiben die des Spiels; die Mod ergänzt sie nur
+[/list]
+
+[size=4][b]Bugs[/b][/size]
+Nutze den Bugs-Tab oder die Kommentare, oder Discord [b]immortal_souul[/b]. Bitte das Venture-Log anhängen und angeben, welche Waffe und welcher Griff.
+
+[size=4][b]Wie diese Mod entstanden ist (wie KI genutzt wurde)[/b][/size]
+Der Code der Mod wurde vom KI-Assistenten [b]Claude[/b] (Anthropic) unter meiner Anleitung geschrieben. Ich habe den Stil festgelegt (Griffe auf „John-Wick-Niveau“, eine neue Pose für jede Waffe, C-clamp, keine automatischen Aktionen), alle Designentscheidungen getroffen und im Headset getestet, mit Aufnahmen nach jeder Session. Die KI hat die C++-Mod und die Offline-Tools geschrieben, die die eigenen Modelle und Handposen des Spiels auslesen, um die Finger an jede Waffe anzupassen, und hat behoben, was ich beim Testen gefunden habe. Es sind keine KI-generierten Grafiken, Modelle, Texturen oder Audiodateien enthalten; die Screenshots stammen aus meinem eigenen Gameplay und aus PC-Renderings der Spielmodelle.
+
+[size=4][b]Lizenz[/b][/size]
+© 2026 ImmortalSouull. Alle Rechte vorbehalten - diese Mod ist [b]nicht Open Source[/b]. Sie wird nur hier auf Nexus Mods und auf [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro]GitHub[/url] veröffentlicht. Du darfst sie spielen, in Videos und Streams zeigen (mit Name der Mod, ihrem Autor ImmortalSouull und der Seite, von der du sie heruntergeladen hast, samt Link) und zu Nexus Collections hinzufügen. Re-Uploads, veränderte Versionen, Übersetzungen und die Wiederverwendung des Codes brauchen meine Erlaubnis - Discord: [b]immortal_souul[/b]. Vollständige Bedingungen: [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/blob/main/LICENSE]LICENSE[/url]; Komponenten von Drittanbietern: [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
+
+[spoiler=Español]
+[size=5][b]H3VR2: Hands of a Pro[/b][/size]
+Animaciones tácticas de manos para [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (la versión de Quest, jugada en PC a través de [b]Venture[/b]). Tus manos virtuales sujetan cada arma como un profesional: los dedos se cierran sobre el modelo de esa misma arma, el pulgar va adelantado o descansa sobre el seguro, la mano de apoyo envuelve la mano de disparo, y las recargas y acciones tienen sus propios movimientos.
+
+[color=#9a948e]El mod se hizo con IA (Claude) bajo la dirección del autor y lo probó el autor. No está afiliado con los desarrolladores del juego. Aquí no se guardan ni se distribuyen archivos del juego.[/color]
+
+[b]Versión actual: 0.5.1[/b]. Dos archivos: [b]Mod Manager with Hands of a Pro[/b] (un solo instalador, lo más fácil) o [b]Hands of a Pro - mod only (.qmod)[/b] para quien ya tiene el [b]H3VR2 Mod Manager[/b]. También en [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/releases]GitHub Releases[/url].
+
+[size=4][b]Agarre profesional para cada arma[/b][/size]
+[list]
+[*]Nuevas posturas de dedos para cada arma de fuego del juego, cerradas sobre el modelo de esa arma concreta (sin dedos flotando ni hundiéndose)
+[*]Disciplina de gatillo: si el dedo no está en el gatillo, el índice queda estirado sobre el armazón; toca el gatillo y está ahí al instante
+[*]Pulgar adelantado sobre el armazón (1911: sobre el seguro; fusiles: junto al selector de tiro)
+[*]Pistola a dos manos: la mano de apoyo envuelve la mano de disparo, pulgares adelante; revólveres: pulgares cruzados abajo
+[*]C-clamp en guardamanos con raíles (M4, SCAR...): pulgar por encima, palma en el lateral
+[*]Agarre libre: guardamanos, bombeo de escopeta, correderas y palancas de carga se pueden coger por cualquier lado
+[*]Apretón por retroceso según el calibre
+[/list]
+
+[size=4][b]Recargas y acciones[/b][/size]
+[list]
+[*]Corredera, bombeo, cerrojo y palanca de carga se agarran con fuerza mientras se mueven; el cerrojo del Mosin se tira con toda la palma
+[*]Acentos en las propias acciones del juego: suelta del cargador, retén de corredera, martillo, press-check
+[*]Cargador vacío / corredera trabada atrás: un pequeño tirón y luego el pulgar se va hacia la suelta del cargador
+[*]Cargadores, cartuchos, speedloaders y peines sujetos como un pro
+[/list]
+
+[size=4][b]Cuchillos y trucos[/b][/size]
+[list]
+[*]Cuchillos: pulgar sobre el lomo, agarre invertido; el karambit gira en tu dedo como un revólver (mantén A+B / X+Y y gira la muñeca)
+[*]Apuntar y lanzar: señala con la mano libre, lanza el cuchillo con la otra y volará hacia donde señalaste (solo ayuda a un lanzamiento que ya va en esa dirección, como mucho 25°, con tu propia velocidad de lanzamiento)
+[*]Moneda rodando por los nudillos, tarjetas de acceso entre dos dedos, herramientas con agarre de trabajo
+[/list]
+
+[size=4][b]Manos vivas[/b][/size]
+[list]
+[*]Las manos se preparan antes de agarrar, sueltan de golpe al lanzar y con suavidad al dejar algo
+[*]Una mano tranquila "lista" en reposo, pequeños gestos sutiles de vez en cuando, señales de mano de fuerzas especiales según la posición real de tus dedos en el mando
+[*]Reacciones solo en los dedos: un respingo cuando te dan, un temblor con poca vida; en cámara lenta las animaciones se ralentizan
+[*]Ligeros toques hápticos en los acentos (se pueden desactivar)
+[/list]
+
+[size=4][b]Ajustes[/b][/size]
+Todo se puede desactivar y ajustar con deslizadores en la página del mod en el [b]H3VR2 Mod Manager[/b], o en [i]prohands.cfg[/i] (el juego lo vuelve a leer cada segundo, los cambios se aplican mientras juegas).
+
+[size=4][b]Requisitos[/b][/size]
+[list]
+[*]Tu propia copia comprada de H3VR2, versión del juego [b]20261210B[/b], en [b]Venture 0.3.0 (Alpha)[/b] en un PC con Windows
+[*][b]Solo PC / Venture[/b] - no funciona en un Quest autónomo
+[*]Para el archivo "solo el mod": el [b]H3VR2 Mod Manager[/b] (tiene su propia página aquí en Nexus y [url=https://github.com/ImmortalSouull/h3vr2-mod-manager]en GitHub[/url])
+[*]Funciona junto con nuestros otros mods de H3VR2 (Cursed, H3MP2)
+[/list]
+
+[size=4][b]Instalación[/b][/size]
+[list=1]
+[*][b]Mod Manager con Hands of a Pro:[/b] descomprime el zip, ejecuta [i]H3VR2-Mod-Manager-prohands-Setup.exe[/i] y pulsa [b]Install[/b] (Instalar) - mete el cargador de mods y Hands of a Pro en tu juego (tu archivo original del juego se conserva). Inicia H3VR2 en Venture.
+[*][b]Solo el mod:[/b] instala el H3VR2 Mod Manager y luego abre [i]prohands.qmod[/i] con él (doble clic o [b]Add mod[/b]).
+[/list]
+Comprobación: el log de Venture ([i]%LOCALAPPDATA%\Venture\logs\runtime-com.rustltd.h3vr2.log[/i]) muestra líneas con [i][ProHands][/i].
+El Mod Manager envía informes de errores (con sus logs) para ayudar a corregir bugs; puedes desactivarlo en su página Help.
+
+[size=4][b]Limitaciones conocidas[/b][/size]
+[list]
+[*]Ligado a la versión del juego 20261210B: tras una actualización del juego hace falta una nueva build (el Mod Manager te avisa)
+[*]Los trucos con cuchillos y monedas se han probado menos que las armas
+[*]Las posturas propias del juego para las acciones (suelta del cargador, retén de corredera...) siguen siendo las del juego; el mod solo las complementa
+[/list]
+
+[size=4][b]Bugs[/b][/size]
+Usa la pestaña Bugs o los comentarios, o Discord [b]immortal_souul[/b]. Adjunta el log de Venture e indica qué arma y qué agarre.
+
+[size=4][b]Cómo se hizo este mod (cómo se usó la IA)[/b][/size]
+El código del mod lo escribió el asistente de IA [b]Claude[/b] (Anthropic) bajo mi dirección. Yo definí el estilo (agarres "a nivel John Wick", una postura nueva para cada arma, C-clamp, nada de acciones automáticas), tomé todas las decisiones de diseño e hice las pruebas con el visor puesto, con grabaciones después de cada sesión. La IA escribió el mod en C++ y las herramientas offline que leen los propios modelos y posturas de manos del juego para ajustar los dedos a cada arma, y corrigió lo que encontré en las pruebas. No se incluye arte, modelos, texturas ni audio generados por IA; las capturas son de mis propias partidas y renders de PC de los modelos del juego.
+
+[size=4][b]Licencia[/b][/size]
+© 2026 ImmortalSouull. Todos los derechos reservados - este mod [b]no es de código abierto[/b]. Solo se publica aquí en Nexus Mods y en [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro]GitHub[/url]. Puedes jugarlo, mostrarlo en vídeos y directos (indicando el nombre del mod, su autor ImmortalSouull y la página de donde lo descargaste, con un enlace) y añadirlo a Nexus Collections. Las resubidas, versiones modificadas, traducciones y la reutilización del código necesitan mi permiso - Discord: [b]immortal_souul[/b]. Términos completos: [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/blob/main/LICENSE]LICENSE[/url]; componentes de terceros: [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
+[/spoiler]
