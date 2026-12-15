@@ -1,4 +1,4 @@
-[size=5][b]H3VR2: Hands of a Pro[/b][/size]
+[size=5][b]Hands of a Pro[/b][/size]
 Tactical hand animations for [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (the Quest build, played on PC through [b]Venture[/b]). Your virtual hands hold every gun like a professional: fingers close on each gun's own model, the thumb rides forward or sits on the safety, the support hand wraps the trigger hand, reloads and actions get their own moves.
 
 [color=#9a948e]The mod was made with AI (Claude) under the author's direction and tested by the author. It is not affiliated with the game's developers. No game files are stored or distributed here.[/color]
@@ -75,7 +75,7 @@ The mod's code was written by the AI assistant [b]Claude[/b] (Anthropic) under m
 © 2026 ImmortalSouull. All rights reserved - this mod is [b]not open source[/b]. It is published only here on Nexus Mods and on [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro]GitHub[/url]. You may play it, show it in videos and streams (name the mod, its author ImmortalSouull and the page you downloaded it from, with a link) and add it to Nexus Collections. Re-uploads, modified versions, translations and reusing the code need my permission - Discord: [b]immortal_souul[/b]. Full terms: [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/blob/main/LICENSE]LICENSE[/url]; third-party parts: [url=https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/blob/main/THIRD_PARTY_NOTICES.txt]THIRD_PARTY_NOTICES.txt[/url].
 
 [spoiler=Русский]
-[size=5][b]H3VR2: Hands of a Pro[/b][/size]
+[size=5][b]Hands of a Pro[/b][/size]
 Тактические анимации рук для [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (Quest-версия, в которую играют на ПК через [b]Venture[/b]). Виртуальные руки держат любое оружие как профи: пальцы смыкаются точно по модели конкретного ствола, большой палец лежит вдоль рамки или на предохранителе, вторая рука обхватывает ведущую, а перезарядка и манипуляции получают свои движения.
 
 [color=#9a948e]Мод сделан с помощью ИИ (Claude) под руководством автора и протестирован автором. Он не связан с разработчиками игры. Здесь не хранятся и не распространяются файлы игры.[/color]
@@ -153,7 +153,7 @@ Mod Manager отправляет отчёты об ошибках (со свои
 [/spoiler]
 
 [spoiler=Polski]
-[size=5][b]H3VR2: Hands of a Pro[/b][/size]
+[size=5][b]Hands of a Pro[/b][/size]
 Taktyczne animacje dłoni do [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (wersja na Quest, w którą gra się na PC przez [b]Venture[/b]). Wirtualne dłonie trzymają każdą broń jak zawodowiec: palce zaciskają się na modelu konkretnej broni, kciuk leży wzdłuż szkieletu albo na bezpieczniku, ręka wspierająca obejmuje rękę strzelającą, a przeładowania i obsługa broni mają własne ruchy.
 
 [color=#9a948e]Mod powstał z pomocą AI (Claude) pod kierunkiem autora i został przez autora przetestowany. Nie jest powiązany z twórcami gry. Nie przechowujemy tu ani nie rozpowszechniamy żadnych plików gry.[/color]
@@ -231,7 +231,7 @@ Kod moda napisał asystent AI [b]Claude[/b] (Anthropic) pod moim kierunkiem. Ja 
 [/spoiler]
 
 [spoiler=Deutsch]
-[size=5][b]H3VR2: Hands of a Pro[/b][/size]
+[size=5][b]Hands of a Pro[/b][/size]
 Taktische Handanimationen für [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (die Quest-Version, auf dem PC über [b]Venture[/b] gespielt). Deine virtuellen Hände halten jede Waffe wie ein Profi: Die Finger schließen sich um das Modell genau dieser Waffe, der Daumen liegt vorne am Rahmen oder auf der Sicherung, die Stützhand umschließt die Schusshand, und Nachladen und Bedienung bekommen eigene Bewegungen.
 
 [color=#9a948e]Die Mod wurde mit KI (Claude) unter Anleitung des Autors erstellt und vom Autor getestet. Sie steht in keiner Verbindung zu den Entwicklern des Spiels. Hier werden keine Spieldateien gespeichert oder verbreitet.[/color]
@@ -309,7 +309,7 @@ Der Code der Mod wurde vom KI-Assistenten [b]Claude[/b] (Anthropic) unter meiner
 [/spoiler]
 
 [spoiler=Español]
-[size=5][b]H3VR2: Hands of a Pro[/b][/size]
+[size=5][b]Hands of a Pro[/b][/size]
 Animaciones tácticas de manos para [b]Hot Dogs, Horseshoes & Hand Grenades 2[/b] (la versión de Quest, jugada en PC a través de [b]Venture[/b]). Tus manos virtuales sujetan cada arma como un profesional: los dedos se cierran sobre el modelo de esa misma arma, el pulgar va adelantado o descansa sobre el seguro, la mano de apoyo envuelve la mano de disparo, y las recargas y acciones tienen sus propios movimientos.
 
 [color=#9a948e]El mod se hizo con IA (Claude) bajo la dirección del autor y lo probó el autor. No está afiliado con los desarrolladores del juego. Aquí no se guardan ni se distribuyen archivos del juego.[/color]
