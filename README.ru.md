@@ -66,7 +66,7 @@
 
 ## Установка
 
-**Вариант 1 — Mod Manager с Hands of a Pro (проще всего).** Скачай `H3VR2-Mod-Manager-prohands-1.1.3.zip`, распакуй и запусти `Setup.exe` внутри, нажми
+**Вариант 1 — Mod Manager с Hands of a Pro (проще всего).** Скачай `H3VR2-Mod-Manager-prohands-1.1.6.zip`, распакуй и запусти `Setup.exe` внутри, нажми
 **Install** (Установить): он поставит в игру загрузчик модов и Hands of a Pro (оригинальный файл игры сохраняется). Запусти H3VR2 в Venture.
 
 **Вариант 2 — только мод.** Скачай `prohands.qmod`. Установи [H3VR2 Mod Manager](https://github.com/ImmortalSouull/h3vr2-mod-manager)
