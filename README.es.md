@@ -66,7 +66,7 @@ Vanilla al lado de Hands of a Pro (renders de PC con el mismo motor):
 
 ## Instalación
 
-**Opción 1 — Mod Manager con Hands of a Pro (lo más fácil).** Descarga `H3VR2-Mod-Manager-prohands-1.1.6.zip`, descomprímelo, ejecuta el `Setup.exe` de dentro y pulsa
+**Opción 1 — Mod Manager con Hands of a Pro (lo más fácil).** Descarga `H3VR2-Mod-Manager-prohands-1.1.7.zip`, descomprímelo, ejecuta el `Setup.exe` de dentro y pulsa
 **Install** (Instalar): mete el cargador de mods y Hands of a Pro en tu juego (tu archivo original del juego se conserva). Inicia H3VR2 en Venture.
 
 **Opción 2 — solo el mod.** Descarga `prohands.qmod`. Instala [H3VR2 Mod Manager](https://github.com/ImmortalSouull/h3vr2-mod-manager)

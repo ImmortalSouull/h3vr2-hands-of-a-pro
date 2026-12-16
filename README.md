@@ -66,7 +66,7 @@ Vanilla next to Hands of a Pro (PC renders of the same engine):
 
 ## Installation
 
-**Option 1 — Mod Manager with Hands of a Pro (easiest).** Download `H3VR2-Mod-Manager-prohands-1.1.6.zip`, unpack it and run the `Setup.exe` inside, press
+**Option 1 — Mod Manager with Hands of a Pro (easiest).** Download `H3VR2-Mod-Manager-prohands-1.1.7.zip`, unpack it and run the `Setup.exe` inside, press
 **Install**: it puts the mod loader and Hands of a Pro into your game (your original game file is kept). Start H3VR2 in Venture.
 
 **Option 2 — mod only.** Download `prohands.qmod`. Install [H3VR2 Mod Manager](https://github.com/ImmortalSouull/h3vr2-mod-manager)
