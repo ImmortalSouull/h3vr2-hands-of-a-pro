@@ -8,7 +8,7 @@ va adelantado o descansa sobre el seguro, la mano de apoyo envuelve la mano de d
 
 ![Hands of a Pro](docs/images/00_cover.jpg)
 
-**Versión actual: 0.5.1** (pre-release). Descargas: [Releases](https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/releases) · Nexus Mods (el enlace aparecerá abajo cuando se apruebe la página del juego).
+**Versión actual: 0.5.2** (pre-release). Descargas: [Releases](https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/releases) · Nexus Mods (el enlace aparecerá abajo cuando se apruebe la página del juego).
 
 > Este mod se hizo con IA (Claude) bajo la dirección del autor y lo probó el autor. No está afiliado
 > con los desarrolladores del juego. Aquí no se guardan ni se distribuyen archivos del juego.
@@ -77,7 +77,7 @@ Comprobación: el log de Venture (`%LOCALAPPDATA%\Venture\logs\runtime-com.rustl
 ## Limitaciones conocidas
 
 - Ligado a la versión del juego 20261210B: tras una actualización del juego hace falta una nueva build (el Mod Manager te avisa).
-- La 0.5.1 corrige los dedos que atravesaban el arma en los agarres de la mano de apoyo; los trucos con cuchillos y monedas se han probado menos que las armas.
+- La 0.5.1 corrige los dedos que atravesaban el arma en los agarres de la mano de apoyo, y la 0.5.2 las yemas que se hundían en la empuñadura principal; los trucos con cuchillos y monedas se han probado menos que las armas.
 - Las posturas propias del juego para las acciones (suelta del cargador, retén de corredera...) siguen siendo las del juego; el mod solo las complementa.
 
 ## Reportar bugs

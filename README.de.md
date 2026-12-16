@@ -8,7 +8,7 @@ liegt vorne am Rahmen oder auf der Sicherung, die Stützhand umschließt die Sch
 
 ![Hands of a Pro](docs/images/00_cover.jpg)
 
-**Aktuelle Version: 0.5.1** (Pre-Release). Downloads: [Releases](https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/releases) · Nexus Mods (Link folgt unten, sobald die Spielseite freigegeben ist).
+**Aktuelle Version: 0.5.2** (Pre-Release). Downloads: [Releases](https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/releases) · Nexus Mods (Link folgt unten, sobald die Spielseite freigegeben ist).
 
 > Diese Mod wurde mit KI (Claude) unter Anleitung des Autors erstellt und vom Autor getestet. Sie steht in keiner Verbindung
 > zu den Entwicklern des Spiels. Hier werden keine Spieldateien gespeichert oder verbreitet.
@@ -77,7 +77,7 @@ Prüfen: Im Venture-Log (`%LOCALAPPDATA%\Venture\logs\runtime-com.rustltd.h3vr2.
 ## Bekannte Einschränkungen
 
 - An die Spielversion 20261210B gebunden: Nach einem Spielupdate wird ein neuer Build gebraucht (der Mod Manager sagt es dir).
-- 0.5.1 behebt Finger, die bei den Griffen der Stützhand durch die Waffe ragen; Messer- und Münztricks wurden weniger getestet als Waffen.
+- 0.5.1 behebt Finger, die bei den Griffen der Stützhand durch die Waffe ragen, 0.5.2 Fingerspitzen, die im Hauptgriff versinken; Messer- und Münztricks wurden weniger getestet als Waffen.
 - Die eigenen Aktionsposen des Spiels (Magazinauswurf, Schlittenfang...) bleiben die des Spiels; die Mod ergänzt sie nur.
 
 ## Bugs melden

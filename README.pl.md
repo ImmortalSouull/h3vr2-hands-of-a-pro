@@ -8,7 +8,7 @@ wzdłuż szkieletu albo na bezpieczniku, ręka wspierająca obejmuje rękę strz
 
 ![Hands of a Pro](docs/images/00_cover.jpg)
 
-**Aktualna wersja: 0.5.1** (pre-release). Pobieranie: [Releases](https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/releases) · Nexus Mods (link pojawi się poniżej, gdy strona gry zostanie zatwierdzona).
+**Aktualna wersja: 0.5.2** (pre-release). Pobieranie: [Releases](https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/releases) · Nexus Mods (link pojawi się poniżej, gdy strona gry zostanie zatwierdzona).
 
 > Ten mod powstał z pomocą AI (Claude) pod kierunkiem autora i został przez autora przetestowany. Nie jest powiązany
 > z twórcami gry. Nie przechowujemy tu ani nie rozpowszechniamy żadnych plików gry.
@@ -77,7 +77,7 @@ Sprawdzenie: w logu Venture (`%LOCALAPPDATA%\Venture\logs\runtime-com.rustltd.h3
 ## Znane ograniczenia
 
 - Powiązany z wersją gry 20261210B: po aktualizacji gry potrzebny jest nowy build (Mod Manager o tym poinformuje).
-- 0.5.1 naprawia przenikanie palców przez broń przy chwycie ręką wspierającą; triki z nożami i monetą były testowane mniej niż broń.
+- 0.5.1 naprawia przenikanie palców przez broń przy chwycie ręką wspierającą, a 0.5.2 opuszki palców wchodzące w główny chwyt; triki z nożami i monetą były testowane mniej niż broń.
 - Własne pozy gry dla akcji (zwalnianie magazynka, zatrzask zamka...) pozostają z gry; mod je tylko uzupełnia.
 
 ## Zgłaszanie błędów

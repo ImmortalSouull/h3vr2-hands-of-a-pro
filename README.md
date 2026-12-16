@@ -8,7 +8,7 @@ forward or sits on the safety, the support hand wraps the trigger hand, reloads 
 
 ![Hands of a Pro](docs/images/00_cover.jpg)
 
-**Current version: 0.5.1** (pre-release). Downloads: [Releases](https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/releases) · Nexus Mods (link below once the game page is approved).
+**Current version: 0.5.2** (pre-release). Downloads: [Releases](https://github.com/ImmortalSouull/h3vr2-hands-of-a-pro/releases) · Nexus Mods (link below once the game page is approved).
 
 > This mod was made with AI (Claude) under the author's direction and tested by the author. It is not affiliated
 > with the game's developers. No game files are stored or distributed here.
@@ -77,7 +77,7 @@ Check: the Venture log (`%LOCALAPPDATA%\Venture\logs\runtime-com.rustltd.h3vr2.l
 ## Known limits
 
 - Tied to game version 20261210B: after a game update a new build is needed (the Mod Manager tells you).
-- 0.5.1 fixes fingers clipping through the support-hand grips; knife and coin tricks have had less testing than guns.
+- 0.5.1 fixes fingers clipping through the support-hand grips, 0.5.2 the fingertips sinking into the main grip; knife and coin tricks have had less testing than guns.
 - The game's own action poses (magazine release, slide catch...) stay the game's; the mod adds to them.
 
 ## Reporting bugs
